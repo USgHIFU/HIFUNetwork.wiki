@@ -29,6 +29,5 @@ SOME CODE YOU WANT TO COMPILE
 SOME CODE YOU DO NOT WANT TO COMPILE
 #endif
 ```
-In the .h file, you should `#define TEST_FLAG`, and include this .h file in your codes.> 
-***
+In the .h file, you should `#define TEST_FLAG`, and include this .h file in your codes.
 
