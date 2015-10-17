@@ -21,5 +21,5 @@ typedef char * t_pointer;
 #endif
 ```
 The difference between `#if` and `#ifdef` is that `#if` can be followed an expression while `#ifdef` can followed by only a macro. And `ifndef` is the opposite of `ifdef`.
-In the development, the pre-defined compiler macros can be used in the test instead of commenting the codes.
+In the development, the pre-defined compiler macros can be used in the test instead of commenting the codes you don't want to compile.
 
